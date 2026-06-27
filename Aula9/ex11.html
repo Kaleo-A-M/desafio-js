@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Numeros</title>
+    <style>
+        body{
+            font: normal 15pt arial;
+            background: #39b3ff;
+        }
+        h1{
+            text-align: center;
+        }
+        input{
+            margin: 10px;
+            display: flex;
+        }
+        #button{
+            width: 70px;
+            height: 30px;
+            background: black;
+            color: white;
+            border-radius: 10px;
+            border: none;
+        }
+        #res{
+            margin: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" name="txtn1" id="txtn1">
+    <input type="number" name="txtn2" id="txtn2">
+    <input type="button" value="Somar" onclick="somar()" id="button">
+
+    <div id="res">Resultado</div>
+
+    <script>
+        function somar() {
+            var tn1 = document.getElementById('txtn1') //guarda o valor do input txtn1
+            var tn2 = document.getElementById('txtn2') //guarda o valor do input txtn2
+            var res = document.getElementById('res')
+            var n1 = Number(tn1.value) //realiza a conversão de string para number 
+            var n2 = Number(tn2.value)
+            var s = n1 + n2 // soma os valores guardados nas variaveis n1 e n2 
+            res.style.color = 'white' // Coloca em branco o texto da resposta 
+            res.innerText = `O valor de ${n1} + ${n2} é igual a ${s} .`
+        }
+    </script>
+</body>
+
+</html>

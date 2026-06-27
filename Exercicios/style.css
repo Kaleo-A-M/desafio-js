@@ -1,0 +1,40 @@
+/*
+noite #002e4bc5
+tarde #d48300c5
+dia #ffdd0087
+*/
+
+body {
+    background: #00aaff87;
+    font: normal 15pt arial;
+}
+
+header {
+    color: white;
+    text-align: center;
+}
+div{
+    text-align: center;
+    padding: 10px;
+}
+
+section {
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    box-shadow: 3px 3px 10px #0000003f;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+#imagem{
+    margin: 10px;
+    width: 250px;
+    height: 250px;
+    border-radius: 150px;
+}

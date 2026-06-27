@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio de condição</title>
+    <style>
+        body {
+            background: #80808050;
+            font: normal 15pt arial;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Olá, vamos trabalhar com condições!</h1>
+    <p>De qual Pais você é ?</p>
+    <input type="text" name="txt1" id="txt1">
+    <input type="button" value="Verificar" onclick="resposta()">
+    <div id="res"></div>
+
+    <script>
+
+        function resposta() {
+            var pais = document.querySelector('input#txt1').value
+            var res = document.getElementById('res')
+            res.innerHTML = `<p> Morando no ${pais}. </p>`
+            if (pais == 'Brasil') {
+                res.innerHTML += `Você é brasileiro!`
+            }
+            else {
+                res.innerHTML += `Você é estrangeiro!`
+            }
+        }
+    </script>
+</body>
+
+</html>

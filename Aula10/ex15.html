@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio de velociadade</title>
+    <style>
+        body {
+            background: #8080802c;
+            margin: 15px;
+            font: normal 15pt arial;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Vamos veridificar se você levou uma multa!</h1>
+    <p>Qual a sua velocidade?</p>
+    Digite sua Velocidade: <input type="number" name="txtvel" id="txtvel">
+    <input type="button" value="Verificar" onclick="resposta()">
+    <div id="res"></div>
+
+    <script>
+        function resposta(){
+            var txtv = document.querySelector('input#txtvel')
+            var res = document.querySelector('div#res')
+            var vel = Number(txtv.value)
+            res.innerHTML = `A sua velocidade é de ${vel} km/h `
+            if (vel > 60) {
+                res.innerHTML += `<br> Você está acima da velocidade!`
+            }
+            else{
+                res.innerHTML += ` <br> Você está  na velocidade da via!`
+            }
+            Res.innerHTML += `Dirija com cuidado sempre!`
+        }
+    </script>
+</body>
+
+</html>

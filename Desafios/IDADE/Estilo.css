@@ -1,0 +1,19 @@
+body{
+    background: #0095ff9c;
+    text-align: center;
+    font: normal 15pt arial;
+}
+h1,p{
+    color: white;
+}
+section{
+    margin: auto;
+    padding: 10px;
+    background: white;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #0000003d;
+}
+#res{
+    padding: 10px;
+}

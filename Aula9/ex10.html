@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 10</title>
+    <style>
+        #box {
+            font: normal 15pt arial;
+            background: #00e400;
+            color: white;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+            border-radius: 10px;
+            border: 3px solid #0000007d;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Vamos trabalhar com Eventos DOM</h1>
+
+    <div id="box" onclick="clicar()" onmouseenter="entrar()" onmouseout="sair()">Interaja...</div>
+
+    <script>
+        var a = document.getElementById('box') // cria uma variavel 'a' para poder chamar o ID 'box'
+
+        // Para nao deixa o HTML com muitas coisas iremos realizar no JS usando ...
+
+
+        addEventListener('click' , clicar)
+        addEventListener('mouseenter' , entrar)
+        addEventListener('mouseout' , sair )
+
+        function clicar() {
+            a.innerHTML = 'Clicou!' //vai mudar o que esta escrito na div para o parametro que for determinado
+            a.style.background = 'red'
+        }
+        function entrar() {
+            a.innerHTML = 'Entrou!'
+            a.style.background = 'yellow' // Muda a cor assim que o mouse entrar na box
+            a.style.color = 'black' // Muda a cor da fonte para Preto quando o mouse entrar na box
+        }
+
+        function sair() {
+            a.innerHTML = 'Saiu!' 
+            a.style.background = '#00e400' // Mudará para a cor da box Original
+            a.style.color = 'white' // Mudará a cor da fonte para a cor Original
+        }
+    </script>
+</body>
+
+</html>
